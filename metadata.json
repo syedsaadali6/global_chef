@@ -1,0 +1,5 @@
+{
+  "name": "Global Chef: Personalized Meal Planner",
+  "description": "An AI-powered recipe generator that crafts breakfast, lunch, and dinner plans based on your available ingredients, featuring a culinary chatbot and global flavors.",
+  "requestFramePermissions": []
+}
